@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Dein dunkelblauer Hintergrund #0f172a = slate-900 */
+    @apply bg-slate-950 text-slate-50 antialiased;
+  }
+}

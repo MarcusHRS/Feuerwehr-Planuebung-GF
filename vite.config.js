@@ -12,8 +12,8 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      // Hier die neuen Namen eintragen:
-      includeAssets: ['favicon.ico', 'apple-touch-icon-v2.png', 'masked-icon.svg'],
+      // NEU V3:
+      includeAssets: ['favicon.ico', 'apple-touch-icon-v3.png', 'masked-icon.svg'],
       manifest: {
         name: 'Feuerwehr Planübung',
         short_name: 'Planübung',
@@ -24,17 +24,17 @@ export default defineConfig({
         orientation: 'landscape',
         icons: [
           {
-            src: 'icon-v2-192.png', // <--- NEU V2
+            src: 'icon-v3-192.png', // <--- NEU V3
             sizes: '192x192',
             type: 'image/png'
           },
           {
-            src: 'icon-v2-512.png', // <--- NEU V2
+            src: 'icon-v3-512.png', // <--- NEU V3
             sizes: '512x512',
             type: 'image/png'
           },
           {
-            src: 'icon-v2-512.png', // <--- NEU V2
+            src: 'icon-v3-512.png', // <--- NEU V3
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable'

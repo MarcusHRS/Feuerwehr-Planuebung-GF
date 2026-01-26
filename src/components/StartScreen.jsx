@@ -43,7 +43,7 @@ export function StartScreen({ onScenarioLoaded }) {
 
       <div className="space-y-2">
         <h1 className="text-5xl font-black tracking-tighter uppercase italic bg-gradient-to-b from-white to-slate-400 bg-clip-text text-transparent">
-          Planübung 2.0
+          Planübung BETA
         </h1>
         <p className="text-slate-400 font-medium">Führungssimulation nach FwDV 100 für Gruppenführer</p>
       </div>

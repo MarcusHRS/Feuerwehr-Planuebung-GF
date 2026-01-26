@@ -14,7 +14,7 @@ export function MainMenu() {
           <Flame size={64} className="text-white" />
         </div>
         <h1 className="text-5xl font-black text-white uppercase italic tracking-tight mb-2">
-          Planübung 2.0
+          Planübung BETA
         </h1>
         <p className="text-slate-400">Digitale Führungssimulation & Szenario-Editor</p>
       </div>

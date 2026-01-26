@@ -32,7 +32,7 @@ export function MainMenu() {
           <div>
             <h2 className="text-2xl font-bold text-white group-hover:text-blue-400">Simulation starten</h2>
             <p className="text-sm text-slate-500 mt-2">
-              Lade ein JSON-Szenario und führe eine Planübung durch.
+              Lade ein Szenario und führe eine Planübung durch.
             </p>
           </div>
         </Card>
@@ -48,7 +48,7 @@ export function MainMenu() {
           <div>
             <h2 className="text-2xl font-bold text-white group-hover:text-purple-400">Szenario Editor</h2>
             <p className="text-sm text-slate-500 mt-2">
-              Erstelle neue Übungen oder bearbeite bestehende Dateien.
+              Erstelle neue Übungen oder bearbeite ein bestehendes Sznario.
             </p>
           </div>
         </Card>

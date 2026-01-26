@@ -53,7 +53,7 @@ export function ApproachPhase({ data, onNext, onBack }) {
             <span>Tipp</span>
           </div>
           <p className="text-xs text-blue-200 leading-relaxed">
-            Nutze die Anfahrt! Lies die Depesche genau. Hast du alle Infos für die Aufstellung?
+            Nutze die Anfahrt! Lies die Depesche genau. Hast du alle Infos für den Einsatz? Was sind diene ersten Befehle?
           </p>
         </div>
       </div>
@@ -80,7 +80,7 @@ export function ApproachPhase({ data, onNext, onBack }) {
                   <Label htmlFor="chk1" className="text-base font-bold cursor-pointer flex items-center gap-2">
                     <MapPin size={16} className="text-blue-500" /> Wo ist es genau?
                   </Label>
-                  <p className="text-xs text-slate-400">Zufahrt, Hydranten, Aufstellflächen prüfen.</p>
+                  <p className="text-xs text-slate-400">Einsatzort, Zufahrt, Hydranten.</p>
                 </div>
               </div>
 
@@ -112,7 +112,8 @@ export function ApproachPhase({ data, onNext, onBack }) {
               Deine Gedanken <span className="text-red-500">*</span>
             </h3>
             <Textarea 
-              placeholder="Notiere hier deine ersten Überlegungen (Pflichtfeld)..." 
+              placeholder="Notiere hier deine ersten Überlegungen (Pflichtfeld)... 
+              z.b. AGT Ausrüsten lassen, Anfahrt über Umgehungsstraße, etc." 
               className="bg-slate-900 border-slate-700 min-h-[120px] text-base focus:border-blue-500"
               value={notes}
               onChange={(e) => setNotes(e.target.value)}

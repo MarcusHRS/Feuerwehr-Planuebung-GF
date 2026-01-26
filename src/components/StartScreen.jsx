@@ -45,7 +45,7 @@ export function StartScreen({ onScenarioLoaded }) {
         <h1 className="text-5xl font-black tracking-tighter uppercase italic bg-gradient-to-b from-white to-slate-400 bg-clip-text text-transparent">
           Planübung 2.0
         </h1>
-        <p className="text-slate-400 font-medium">Führungssimulation nach FwDV 100</p>
+        <p className="text-slate-400 font-medium">Führungssimulation nach FwDV 100 für Gruppenführer</p>
       </div>
 
       {/* Der Upload Button - Wir tricksen hier: Das hässliche Input-Feld ist versteckt */}

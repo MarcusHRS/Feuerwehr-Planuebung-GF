@@ -75,7 +75,7 @@ export function ColdPhase({ data, onNext, onBack }) {
             
             {!isReady && (
               <p className="text-xs text-red-500 font-bold text-right animate-pulse">
-                Pflichtfeld: Bitte beschreibe das Gebäude.
+                Pflichtfeld: Bitte beschreibe das Gebäude / die Einsatzstelle.
               </p>
             )}
           </div>
@@ -86,7 +86,7 @@ export function ColdPhase({ data, onNext, onBack }) {
             className="w-full h-14 text-lg font-bold bg-blue-600 hover:bg-blue-500 disabled:bg-slate-800 disabled:text-slate-600 shadow-lg shadow-blue-900/20 mt-4 transition-all"
           >
             {isReady ? (
-              <span className="flex items-center gap-2">Weiter zur Fahrzeugaufstellung <ArrowRight /></span>
+              <span className="flex items-center gap-2">Weiter zum Taktikplan <ArrowRight /></span>
             ) : (
               "Bitte Beschreibung eingeben..."
             )}

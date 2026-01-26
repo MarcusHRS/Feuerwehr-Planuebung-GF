@@ -55,7 +55,7 @@ export function AssessmentPhase({ missionData, onNext, onBack }) {
         <Card className="bg-slate-950 border-slate-800 text-white shadow-xl">
           <CardHeader>
             <CardTitle className="text-sm font-bold uppercase tracking-widest text-slate-400">
-              Sicherheits-Check
+              Sicherheits-Check (Diskutiert im Team)
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
